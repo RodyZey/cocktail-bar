@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bar Manager</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin-style.css">
+</head>
+<body>
+<header class="bar"><span class="logo">Bar manager</span><nav><a href="index.html">Menu</a></nav></header>
+<main>
+<form id="login" class="panel"><label>Password<input type="password" id="password" required autocomplete="current-password"></label><button class="primary">Open orders</button><p id="loginError" role="alert"></p></form>
+<section id="dashboard" hidden>
+<div class="stats"><p><b id="pending">0</b>Waiting</p><p><b id="today">0</b>Today</p><p><b id="total">0</b>All orders</p></div>
+<p id="syncError" role="alert" hidden>Can’t reach the order service. It will retry.</p>
+<div class="tools"><button id="refresh">Refresh</button><button id="clear">Clear completed</button><button id="logout">Log out</button></div>
+<div id="orders"></div>
+</section>
+</main>
+<script src="config.js"></script><script src="admin-script.js"></script>
+</body></html>
